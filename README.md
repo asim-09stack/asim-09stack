@@ -1,8 +1,9 @@
 ### Hi, I am Asim 👋
 
 - 🧑‍💻 Fullstack **web and mobile application developer**
-- 📱 I build cross-platform mobile apps with React Native and Expo
-- 🌐 ...and the APIs behind them in Spring Boot, .NET, Node.js and FastAPI
+- 🌐 I build web applications with React, TypeScript and Node.js
+- 📱 ...and cross-platform mobile apps with React Native and Expo
+- ⚙️ Backends and REST APIs in Spring Boot, .NET, Node.js and FastAPI
 - 🔐 Interested in offline-first apps, encryption, and systems programming
 
 ---
@@ -15,7 +16,6 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 #### Frontend & Mobile
 
@@ -36,6 +36,7 @@
 #### Databases
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 #### Cloud & Tools
